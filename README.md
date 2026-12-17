@@ -1,5 +1,3 @@
-# Autotrack
-Autotrack is an personal expense vehicle management application made using python it is a terminal based application
 # AutoTrack - Vehicle Maintenance Tracker
 
 AutoTrack is a command-line vehicle management app written in Python. It lets you keep track of your vehicles, expenses, maintenance, fuel usage, and important vehicle documents.
@@ -30,8 +28,8 @@ cd "D:\mca\vehicle_maintenace_tracker"
 Install the required package:
 
 ```powershell
-
-```python -m pip install rich
+python -m pip install rich
+```
 
 To enable charts, install Matplotlib too:
 
@@ -49,7 +47,9 @@ If `python` is not recognized, try `py auto.py`. If neither command works, insta
 
 ## Data
 
-The application reads and writes `vehicles.json` in the current working directory. Run `auto.py` from the project folder so your vehicle data is saved in the project’s `vehicles.json` file. Keep a backup of this file if you want to preserve your records.
+The application stores vehicle data locally in `vehicles.json`. This file is not included in the repository. You do not need to create it manually: when it is missing, the application starts with an empty database and creates the file when you add your first vehicle.
+
+Run `auto.py` from the project folder so the generated file is saved there. Keep a backup of `vehicles.json` if you want to preserve your records.
 
 ## First use
 
